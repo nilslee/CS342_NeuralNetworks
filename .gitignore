@@ -1,0 +1,21 @@
+.DS_Store
+
+# Jupyter Checkpoints
+**/.ipynb_checkpoints
+.virtual_documents
+
+# Anaconda/Environment files
+anaconda_projects/
+.anaconda/
+env/
+venv/
+
+# Data Files
+/HW2/SpeechCommands
+/HW2/$RQB4HGV
+/HW2/fashionMNIST_data/
+/HW2/speech_commands_v0.02.tar.gz
+/FinalProject/data
+
+# Compressed Project Files
+/FinalProject/CS342_Final_Project.zip
